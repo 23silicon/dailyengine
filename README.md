@@ -6,7 +6,7 @@ Daily Digest pulls together your goals, schedule, tasks, project trackers, and o
 
 It also includes **ResumeForge**, a tool that takes your background and a job posting and produces a one-page, ATS-ready resume.
 
-Runs locally on your machine. No accounts, no cloud, no database — just your keys in a `.env` file and your data stored as plain files.
+Runs locally on your machine. 
 
 ---
 
